@@ -10,7 +10,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1000&color=0AA5A8&center=true&vCenter=true&width=720&lines=I+spot+a+real+problem.+I+ship+the+product.;From+idea+to+production%2C+end-to-end%2C+solo.;7%2C500%2B+tests.+%E2%82%AC0%2Fmonth+infra.+In+production.;Looking+for+teams+that+move+fast." alt="I spot a real problem. I ship the product." />
 
-<a href="https://peer4u.app"><img src="https://img.shields.io/badge/peer4u.app-LIVE-0aa5a8?style=for-the-badge&logo=rocket&logoColor=white" alt="peer4u.app" /></a>
+<a href="https://peer4u.app/demo/"><img src="https://img.shields.io/badge/Peer4U-TRY_THE_DEMO-0aa5a8?style=for-the-badge&logo=rocket&logoColor=white" alt="peer4u.app" /></a>
 <a href="https://labtory.peer4u.app"><img src="https://img.shields.io/badge/Labtory-LIVE-8b5cf6?style=for-the-badge&logo=webxr&logoColor=white" alt="Labtory" /></a>
 <a href="mailto:ajrd91@gmail.com"><img src="https://img.shields.io/badge/Let's_talk-ajrd91%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <img src="https://komarev.com/ghpvc/?username=ALRO-GM&style=for-the-badge&color=3178c6&label=Profile+views" alt="Profile views" />
@@ -23,7 +23,7 @@
 
 <br/>
 
-## 🚀 Flagship · [Peer4U](https://github.com/ALRO-GM/sanatorio-42) — built, launched and operated solo
+## 🚀 Flagship · [Peer4U](https://peer4u.app/demo/) — built, launched and operated solo
 
 <table>
 <tr>
@@ -35,12 +35,12 @@
 
 **How it runs.** Solo, from idea to production: product, UX, API, database, deploy and on-call. Ships changes almost daily, behind a CI that blocks any red build.
 
-<a href="https://peer4u.app"><b>Open the app →</b></a> &nbsp;·&nbsp; <a href="https://peer4u.app/demo/"><b>Try the demo (no account) →</b></a>
+<a href="https://peer4u.app/demo/"><b>Try the demo as a visitor (no account, made-up data) →</b></a>
 
 </td>
 <td width="56%" valign="top">
 
-<a href="https://peer4u.app/demo/"><img src="https://raw.githubusercontent.com/ALRO-GM/sanatorio-42/HEAD/docs/img/portada.webp" alt="Peer4U screenshots" width="100%" /></a>
+<a href="https://peer4u.app/demo/"><img src="https://raw.githubusercontent.com/ALRO-GM/ALRO-GM/main/assets/peer4u.webp" alt="Peer4U screenshots" width="100%" /></a>
 
 </td>
 </tr>
